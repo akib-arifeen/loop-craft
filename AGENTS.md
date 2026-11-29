@@ -159,11 +159,14 @@ Board: GitHub Project "Akib HQ" (fields: Purpose, Stage, Agent, Type, Risk, Cost
 
 ## This project
 
-- **Purpose:** portfolio (secondary: hobby). See the purpose table above for what
-  "done" means.
-- **What it is:** (one sentence)
-- **Stack:**
-- **Run:** `...`
-- **Test / verify:** `...`
-- **Deploy / demo:**
-- **Notes for agents:** anything non-obvious about this codebase.
+- **Purpose:** portfolio (secondary: hobby).
+- **What it is:** LoopCraft, a browser multi-track looper: synthesized demo session, drum grid,
+  chord lane, pad and mic recording, mixer and effects, key-aware sample shelf, seamless WAV
+  export, shareable URL state.
+- **Stack:** Next.js + React + TypeScript; all audio synthesized with the Web Audio API; no
+  audio files, no audio libraries, no server.
+- **Run:** `npm install && npm run dev` (port 3102)
+- **Test / verify:** `npm run typecheck && npm test`
+- **Deploy / demo:** Vercel
+- **Notes for agents:** timing runs on the audio clock; `window.__loopcraft` exposes the project
+  API documented in the README. Keep the "no third-party audio" rule.
